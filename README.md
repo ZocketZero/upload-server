@@ -17,6 +17,12 @@ A simple HTTP file upload server written in Rust using `actix-web`.
 upload-server --host 127.0.0.1 --port 8080 --path ./uploads
 ```
 
+### Install
+
+```bash
+cargo install upload-server
+```
+
 ### Build
 
 ```bash
