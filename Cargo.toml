@@ -2,6 +2,9 @@
 name = "upload-server"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+authors = ["ZocketZero <zocketzero@proton.me>"]
+repository = "https://github.com/ZocketZero/upload-server"
 
 [dependencies]
 actix-multipart = "0.8.11"
