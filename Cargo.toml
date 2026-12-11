@@ -1,5 +1,6 @@
 [package]
 name = "upload-server"
+description = "A simple HTTP file upload server written in Rust using actix-web."
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
